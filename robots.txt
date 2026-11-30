@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zebdentalandaestheticstudio.com/sitemap.xml
