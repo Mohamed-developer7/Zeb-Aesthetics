@@ -1,4 +1,5 @@
 (function(){
+var lv=document.getElementById('live');if(lv){try{var hr=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hour12:false,timeZone:'Asia/Karachi'}).format(new Date());var op=hr>=11&&hr<22;lv.className='live '+(op?'on':'off');lv.innerHTML='<i></i>'+(op?'Open now \u00b7 until 10 PM':'Closed now \u00b7 opens 11 AM');lv.hidden=false}catch(e){}}
 document.documentElement.classList.add('js');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.sec .wrap>*,.cta .wrap>*,.rows .row,.why>div').forEach(function(n){n.classList.add('rv');io.observe(n)})}
 var b=document.querySelector('.mb'),l=document.getElementById('nl');
